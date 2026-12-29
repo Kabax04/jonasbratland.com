@@ -67,3 +67,4 @@ Explore other features within foobar2000. From playlists to DSP effects, thereâ€
 If foobar2000 isnâ€™t your preference, other software options exist. If you want a software just for splitting flac-files, [CUETools](http://cue.tools/wiki/CUETools_Download) might be what you're looking for. 
 Applications like VLC or Audacity also handle audio file management effectively.
 
+*Written with AI-assistance. Based on a video made with no AI-assistance.*
